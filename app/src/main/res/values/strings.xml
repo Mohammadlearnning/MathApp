@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">معلم الرياضيات</string>
+    <!-- Add this line to apply a modern font -->
+    <string name="font_family">sans-serif-medium</string>
+
+    <!-- ... (باقي النصوص كما هي بدون تغيير) -->
+    <!-- Main Activity -->
+    <string name="main_title">مرحباً بك في معلم الرياضيات</string>
+    <string name="btn_lessons">الدروس</string>
+    <string name="btn_profile">الملف الشخصي</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+
+    <!-- Lesson List Activity -->
+    <string name="lessons_title">قائمة الدروس</string>
+    <string name="difficulty_label">المستوى: %s</string>
+    <string name="difficulty_easy">سهل</string>
+    <string name="difficulty_medium">متوسط</string>
+    <string name="difficulty_hard">صعب</string>
+
+    <!-- Lesson Detail Activity -->
+    <string name="btn_start_quiz">ابدأ الاختبار</string>
+
+    <!-- Quiz Activity -->
+    <string name="quiz_question_number">السؤال %d من %d</string>
+    <string name="btn_next_question">التالي</string>
+    <string name="btn_finish_quiz">إنهاء الاختبار</string>
+    <string name="quiz_result_title">نتيجة الاختبار</string>
+    <string name="quiz_result_score">نقاطك: %d / %d</string>
+    <string name="quiz_result_time">الوقت المستغرق: %d ثانية</string>
+    <string name="btn_back_to_lessons">العودة للدروس</string>
+
+    <!-- Profile Activity -->
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_username">اسم المستخدم: %s</string>
+    <string name="profile_total_score">مجموع النقاط: %d</string>
+    <string name="profile_no_results">لا توجد نتائج سابقة.</string>
+    <string name="profile_results_history">سجل النتائج</string>
+    <string name="result_item_lesson">درس: %s</string>
+    <string name="result_item_score">النتيجة: %d/%d</string>
+    <string name="result_item_date">التاريخ: %s</string>
+
+    <!-- Login Activity -->
+    <string name="login_title">تسجيل الدخول</string>
+    <string name="username_hint">اسم المستخدم</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="btn_login">دخول</string>
+    <string name="go_to_register_hint">ليس لديك حساب؟ سجل الآن</string>
+
+    <!-- Register Activity -->
+    <string name="register_title">إنشاء حساب جديد</string>
+    <string name="confirm_password_hint">تأكيد كلمة المرور</string>
+    <string name="btn_register">سجل</string>
+    <string name="go_to_login_hint">لديك حساب بالفعل؟ سجل دخول</string>
+    <!-- Admin Dashboard -->
+    <string name="admin_dashboard_title">لوحة تحكم المشرف</string>
+    <string name="btn_manage_lessons">إدارة الدروس</string>
+    <string name="btn_manage_questions">إدارة الأسئلة</string>
+    <!-- Manage Lessons -->
+    <string name="add_lesson_desc">إضافة درس جديد</string>
+    <string name="edit_lesson_desc">تعديل الدرس</string>
+    <string name="delete_lesson_desc">حذف الدرس</string>
+    <!-- Manage Questions -->
+    <string name="add_question_desc">إضافة سؤال جديد</string>
+    <string name="edit_question_desc">تعديل السؤال</string>
+    <string name="delete_question_desc">حذف السؤال</string>
+</resources>

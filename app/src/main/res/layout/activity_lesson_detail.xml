@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginVertical="@dimen/margin_large"
+    android:fillViewport="true"
+    android:background="?attr/colorSurface"
+    tools:context=".ui.LessonDetailActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_large">
+
+        <TextView
+            android:id="@+id/textViewLessonTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lesson Title"
+            android:textSize="@dimen/text_size_xlarge"
+            android:textColor="?attr/colorPrimary"
+            android:textStyle="bold"
+            android:layout_marginBottom="@dimen/margin_medium"/>
+
+        <TextView
+            android:id="@+id/textViewLessonContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lesson content goes here..."
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="?attr/colorOnSurface"
+            android:lineSpacingMultiplier="1.2"
+            android:layout_marginBottom="@dimen/margin_large"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="?attr/colorOutlineVariant"
+            android:layout_marginBottom="@dimen/margin_large"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_start_quiz"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/button_height"
+            android:text="@string/btn_start_quiz" />
+
+    </LinearLayout>
+</ScrollView>
